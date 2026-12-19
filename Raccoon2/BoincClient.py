@@ -250,7 +250,8 @@ class BoincService:
                 '<open_name>input.zip</open_name>\n'
                 '</file_ref>\n'
                 '<target_nresults>2</target_nresults>'
-                '<min_quorum>2</min_quorum>'
+                '<min_quorum>1</min_quorum>'
+                '<max_total_results>2</max_total_results>'
                 '</workunit>\n'
                 '</input_template>\n'
                 )
